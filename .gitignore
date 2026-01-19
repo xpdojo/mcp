@@ -1,0 +1,6 @@
+# Python
+venv/
+.venv/
+
+# JavaScript
+node_modules/
